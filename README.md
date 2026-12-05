@@ -73,5 +73,4 @@ roughly 1.5 GB, versus ~76 MB here.
 
 ## Credits
 
-Art and audio generated for this project. Engine code written with
-[Claude Code](https://claude.com/claude-code).
+Art and audio generated for this project.
