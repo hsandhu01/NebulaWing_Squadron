@@ -12,8 +12,6 @@ assets/raw/
 assets/_unused/
 
 # Original generator exports dropped in the project root
-Meshy_AI_*.glb
-Meteor-Meshy_AI_*.glb
 Friend*.glb
 Shield-power-up_*.glb
 
@@ -22,8 +20,6 @@ nebulawing_midpoly_ship_package/
 nebulawing_sound_pack/
 *.zip
 ice-shield-power-up.png
-
-# Local editor/tool settings
 
 # Superseded procedural ship model
 ship_lowpoly_backup.js
